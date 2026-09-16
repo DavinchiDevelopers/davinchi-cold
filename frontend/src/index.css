@@ -1,0 +1,138 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+
+*, *::before, *::after { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  background: #F5F5F5;
+}
+
+/* Sidebar logo area */
+.dv-logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 20px 20px 16px;
+  border-bottom: 1px solid rgba(255,255,255,0.07);
+  margin-bottom: 8px;
+}
+.dv-logo-mark {
+  width: 32px;
+  height: 32px;
+  object-fit: contain;
+}
+.dv-logo-text {
+  font-size: 17px;
+  font-weight: 700;
+  letter-spacing: -0.03em;
+  color: #ffffff;
+  line-height: 1;
+}
+.dv-logo-text span {
+  color: #C5F135;
+}
+
+/* Sidebar project label */
+.dv-project-label {
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #555;
+  padding: 0 20px 12px;
+}
+
+/* Stat cards */
+.stat-card {
+  background: #fff;
+  border: 1px solid #E2E2E2;
+  border-radius: 12px;
+  padding: 20px 24px;
+}
+.stat-card .label {
+  font-size: 12px;
+  font-weight: 500;
+  color: #888;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  margin-bottom: 6px;
+}
+.stat-card .value {
+  font-size: 28px;
+  font-weight: 800;
+  color: #141414;
+  letter-spacing: -0.04em;
+  line-height: 1;
+}
+.stat-card .value.accent {
+  color: #C5F135;
+}
+
+/* Page header */
+.page-header {
+  margin-bottom: 24px;
+}
+.page-header h2 {
+  font-size: 22px;
+  font-weight: 800;
+  letter-spacing: -0.03em;
+  color: #141414;
+  margin: 0 0 2px;
+}
+.page-header p {
+  font-size: 13px;
+  color: #888;
+  margin: 0;
+}
+
+/* Status badge */
+.status-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 12px;
+  font-weight: 500;
+  padding: 2px 10px;
+  border-radius: 999px;
+}
+.status-new { background: #EBF5FF; color: #1677ff; }
+.status-contacted { background: #FFF7E6; color: #d48806; }
+.status-replied { background: #F6FFED; color: #389e0d; }
+.status-no_answer { background: #F5F5F5; color: #888; }
+.status-not_interested { background: #FFF1F0; color: #cf1322; }
+
+/* Lime primary button override */
+.ant-btn-primary {
+  background: #C5F135 !important;
+  color: #0D0D0D !important;
+  border-color: #C5F135 !important;
+  font-weight: 600;
+}
+.ant-btn-primary:hover {
+  background: #D4F858 !important;
+  border-color: #D4F858 !important;
+}
+
+/* Table clean */
+.ant-table-thead > tr > th {
+  font-size: 12px !important;
+  font-weight: 600 !important;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: #888 !important;
+}
+
+/* Make Ant Design Sider children fill full height with flex column */
+.ant-layout-sider-children {
+  display: flex !important;
+  flex-direction: column !important;
+  height: 100% !important;
+  overflow: hidden;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar { width: 6px; height: 6px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: #ddd; border-radius: 3px; }
